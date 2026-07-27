@@ -3,7 +3,7 @@
 
 ## Integrantes
 - Diego Gaspar - RM568924
-- Nicolas Fois Lima - RM571619 (Representante)
+- Nicolas Fois Lima - RM571619 
 - Vitor Matias do Nascimento - RM572761
 
 ## Descrição
